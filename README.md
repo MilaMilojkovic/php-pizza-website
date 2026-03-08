@@ -28,46 +28,6 @@ The project demonstrates basic PHP concepts such as includes, arrays, and dynami
 
 ---
 
-## Project Structure
-
-pizzaSite
-│
-├── css
-│ ├── theme.css
-│ ├── owl.carousel.css
-│ └── assets/
-│
-├── img
-│ ├── hero/
-│ ├── pizzas/
-│ ├── about.jpg
-│ └── logo.png
-│
-├── js
-│ ├── jquery.js
-│ ├── main.js
-│ └── owl.carousel.js
-│
-├── partials
-│ ├── about.php
-│ ├── contact.php
-│ ├── footer.php
-│ ├── form.php
-│ ├── header.php
-│ ├── homepage.php
-│ ├── menu.php
-│ ├── pizza.php
-│ ├── slider.php
-│ └── social.php
-│
-├── index.php
-├── about.php
-├── contact.php
-├── pizzas.php
-└── single-pizza.php
-
----
-
 ## How to Run the Project
 
 This project uses **PHP**, so it must run on a local server such as **XAMPP**.
