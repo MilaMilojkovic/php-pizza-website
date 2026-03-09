@@ -38,7 +38,10 @@ Download and install XAMPP if you don't already have it.
 
 ### 2️⃣ Start Apache
 
-Open **XAMPP Control Panel** and start:
+Open **XAMPP Control Panel** the Apache server. 
+
+Apache and mySQL 
+Open the XAMPP Control Panel and start the Apache server.
 
 ### 3️⃣ Move the project to the server directory
 
